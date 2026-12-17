@@ -37,6 +37,7 @@ cask "obsidian"
 cask "plex"
 cask "quicklook-video" # Thumbnails for MKV and other video formats
 cask "raindropio"
+cask "rectangle" # Window management
 cask "runescape"
 cask "sidequest" # Sideloading content onto Oculus Quest
 cask "steam"
